@@ -5,7 +5,6 @@ Aplikasi mobile **Galeri Foto** berbasis Flutter dengan penyimpanan online Supab
 ## Anggota Kelompok & Peran
 
 | No | NIM      | Nama                     | Peran | Branch Minggu 1 |
-| :-: |----------|--------------------------| --- | --- |
 | 1 | 25090040 | Sinta Azqiya Amaylia     | Mahasiswa A — Repo & Integrasi | `main` |
 | 2 | 25090055 | Maulana Adhiem Arrizqqie | Mahasiswa B — Data & Halaman Galeri | `setup/supabase` |
 | 3 | 25090062 | Sigit Arianto            | Mahasiswa C — Form & Dokumentasi | `docs/readme` |
